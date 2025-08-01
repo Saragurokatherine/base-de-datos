@@ -1,0 +1,340 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --background-color: #f4f4f4;
+  --background-color-dark: #e0e0e0;
+  --background-color-light: #ffffff;
+
+  --primary-color: #3498db;
+  --secondary-color: #2ecc71;
+  --font-family: 'Arial', sans-serif;
+  --font-size: 16px;
+  --border-radius: 4px;
+
+}
+
+
+body {
+  background-color: var(--background-color);
+  color: var(--primary-color);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  padding: 1em;
+
+  font-family: var(--font-family);
+  font-weight: normal;
+  text-align: left;
+  background-color: var(--background-color-light);
+  color: var(--primary-color);
+  border: 1px solid var(--border-color);
+
+  font-size: var(--font-size);
+  line-height: 1.6;
+  margin-bottom: 1em;
+
+  line-height: 1.5;
+  cursor: wait;
+}
+body, html {
+  background-color: var(--background-color);
+  color: var(--primary-color);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  padding: 1em;
+
+  height: 100%;
+  margin: 0;
+
+}
+header {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 1em;
+  text-align: center;
+
+  font-family: var(--font-family);
+  font-size: var(--font-size);
+  font-weight: bold;
+
+}
+form {
+  background-color: var(--background-color-light);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  padding: 1em;
+  margin-bottom: 1em;
+}
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 0.5em;
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  margin-bottom: 1em;
+}
+input[type="text"]:focus,
+input[type="password"]:focus {
+  border-color: var(--secondary-color);
+  outline: none;
+}
+
+input[type="submit"] {
+  background-color: var(--secondary-color);
+  color: white;
+  border: none;
+  border-radius: var(--border-radius);
+  padding: 0.5em 1em;
+  cursor: pointer;
+
+}
+#inventorySummary {
+  background-color: var(--background-color-light);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  padding: 1em;
+  margin-bottom: 1em;
+}
+
+#inventorySummary h3 {
+  margin-top: 0;
+}
+.header, h1, h2, h3 {
+  background-color: var(--background-color-light);
+  color: var(--primary-color);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  padding: 1em;
+
+  font-weight: bold;
+
+  margin-bottom: 0.5em;
+
+}
+.header {
+  font-family: var(--font-family);
+  font-size: var(--font-size);
+  font-weight: bold;
+
+  text-align: center; 
+
+}
+.header h1 {
+  font-size: 2em;
+  margin-bottom: 0.5em;
+}
+.header h2 {
+  font-size: 1.5em;
+  margin-bottom: 0.5em;
+}
+
+.header h3 {
+  font-size: 1.2em;
+  margin-bottom: 0.5em;
+}
+.header h4 {
+  font-size: 1em;
+  margin-bottom: 0.5em;
+}
+class a {
+  background-color: var(--background-color-light);
+
+  color: var(--primary-color);
+
+  text-decoration: none;
+
+}
+
+a:hover {
+  background-color: var(--background-color-dark);
+  color: white;
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  padding: 0.5em 1em;
+
+  text-decoration: underline;
+
+}
+
+button {
+  font-family: var(--font-family);
+  font-size: var(--font-size);
+  font-weight: bold;
+
+  background-color: var(--secondary-color);
+
+  color: white;
+  border: none;
+  border-radius: var(--border-radius);
+  padding: 0.5em 1em;
+  cursor: pointer;
+
+
+}
+.danger {
+  background-color: red;
+  color: white;
+}
+
+button:hover {
+  color: white;
+
+  background-color: darken(var(--secondary-color), 10%);
+  border: 1px solid darken(var(--secondary-color), 15%);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background-color: var(--primary-color); 
+
+  padding: 1em;
+  
+
+}
+.btn {
+  font-family: var(--font-family);
+  font-size: var(--font-size);
+  font-weight: bold;
+
+  background-color: var(--secondary-color);
+  color: white;
+  border: none;
+  border-radius: var(--border-radius);
+  padding: 0.5em 1em;
+  cursor: pointer;
+
+
+}
+.primary {
+
+  background-color: var(--primary-color);
+  color: white;
+  border: 1px solid darken(var(--primary-color), 15%);
+  border-radius: var(--border-radius);
+  padding: 0.5em 1em;
+  cursor: pointer;
+
+}
+.primary:hover {  
+  background-color: darken(var(--primary-color), 10%);
+  border: 1px solid darken(var(--primary-color), 15%);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+
+}
+
+nav a {
+  background-color: var(--primary-color);
+
+  color: white;
+
+  margin: 0 1em;
+
+}
+
+nav a:hover {
+  background-color: darken(var(--primary-color), 10%);
+  border: 1px solid darken(var(--primary-color), 15%);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+
+  text-decoration:dashed;
+
+}
+ul {
+  background-color: var(--background-color-light);
+  border: 1px solid var(--border-color);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+
+  list-style: none;
+
+  padding: 0;
+
+}
+ul.breadcrumb a {
+  color: var(--primary-color);
+  text-decoration: none;
+  padding: 0.5em;
+} 
+ul li {
+  background-color: var(--background-color-light);
+
+  padding: 0.5em;
+
+  border-bottom: 1px solid var(--border-color);
+}
+ul li:last-child {
+
+  border-bottom: none;
+}
+ul li a {
+  background-color: var(--background-color-light);
+
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+
+li {
+  background-color: var(--background-color-light);
+  padding: 0.5em;
+  border: 1px solid var(--border-color);
+
+  margin: 0.5em 0;
+} 
+li:hover {
+  background-color: var(--background-color-dark);
+  color: white;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+
+}
+li:last-child {
+
+  border-bottom: none;
+}
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+
+main {
+  background-color: var(--background-color-light);
+  border: 1px solid var(--border-color);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+
+  padding: 2em;
+
+} 
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+  }
+@keyframes identifier {
+    0% {
+      transform: translateY(0);
+    }
+    100% {
+      transform: translateY(-10px);
+    }
+  }
+
+  nav a {
+    margin: 0.5em 0;
+  }
+}
+
+footer {
+  background-color:black;
+  color: white;
+  padding: 1em;
+  text-align: center;
+}

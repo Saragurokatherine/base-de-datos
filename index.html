@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="styles.css" />
+    <title>Vite App</title>
+    <meta name="description" content="A Vite.js project" />
+    <link rel="icon" type="image/x-icon" href="/vite.svg" />
+
+  </head>
+  
+  <body class="login-page">
+  <header>
+    <h1>Mi Aplicación</h1>
+    <p>Bienvenido a la aplicación de gestión de inventario</p>
+  </header>
+
+  <div class="login-container">
+    
+    <button type="button" id="loginButton">Iniciar Sesión</button>
+    <form id="loginForm">
+
+      <input type="text" placeholder="Usuario" required />
+
+      <input type="password" placeholder="Contraseña" required />
+      <button type="submit">Ingresar</button>
+      <button type="button" id="forgotPasswordButton">¿Olvidaste tu contraseña?</button>
+      
+    </form>
+    <p>¿No tienes cuenta? <a href="registro.html">Regístrate</a></p>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+
+  <nav>
+    <ul>
+      <li><button type="button" id="addProductButton">Agregar Producto</button></li>
+
+      
+      <li><button type="button" id="editProductButton">Editar Producto</button></li>
+
+      <li><button type="button" id="deleteProductButton">Eliminar Producto</button></li>
+      <li><button type="button" id="viewInventoryButton">Ver Inventario</button></li>
+      <li><button type="button" id="searchProductButton">Buscar Producto</button></li>
+      <li><button type="button" id="generateReportButton">Generar Reporte</button></li>
+      
+      
+    </ul>
+  </nav>
+
+  <nav class="navbar">
+    
+  
+    <div class="user-info">
+      <img src="user-avatar.png" alt="Avatar de Usuario" class="avatar" />
+
+      <p><button>Juan Pérez</button></p>
+      <p>Rol: Administrador</p> 
+
+      <button id="logoutButton">Cerrar Sesión</button>
+    </div>
+
+  </nav>
+
+  <main>
+
+    <h2>Bienvenido a la aplicación</h2>
+    <p>Resumen del inventario y acciones rápidas.</p>
+    <div id="inventorySummary">
+      <h3>Resumen del Inventario</h3>
+      <p>Total de productos: 150</p>
+      <p>Productos más vendidos: Producto A, Producto B</p>
+    </div>
+
+  </main>
+</body>
+<footer>
+  <p>&copy; 2023 Mi Aplicación. Todos los derechos reservados.</p>
+  <nav>
+    <ul>
+      <li><a href="politica.html">Política de Privacidad</a></li>
+      <li><a href="terminos.html">Términos de Servicio</a></li>
+    </ul>
+  </nav>
+</footer>
+
+
+
+</html>
+
